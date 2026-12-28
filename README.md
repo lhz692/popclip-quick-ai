@@ -19,7 +19,7 @@
 
 ### 方式一：Releases（推荐）
 
-1. 打开 [Releases](https://github.com/lhz692/tinycast-popclip-quick-ai/releases/latest)，下载 `Quick-AI.popclipextz`。
+1. 打开 [Releases](https://github.com/lhz692/popclip-quick-ai/releases/latest)，下载 `Quick-AI.popclipextz`。
 2. 双击下载的 `Quick-AI.popclipextz`，PopClip 会提示安装。
 3. 在 PopClip 设置中确认“Quick AI”已启用。
 
