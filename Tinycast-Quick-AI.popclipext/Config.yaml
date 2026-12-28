@@ -1,0 +1,31 @@
+#popclip
+name: Quick AI
+icon: symbol:sparkles
+requirements: [text]
+options:
+  - identifier: delivery
+    type: multiple
+    label: 传递方式
+    description: “热键”无需确认，但依赖 Tinycast 唤出快捷键；“链接”每次会在 Tinycast 里弹出确认。
+    values: [hotkey, deeplink]
+    valueLabels: [热键（推荐）, 链接（deeplink）]
+    defaultValue: hotkey
+  - identifier: paletteHotkey
+    type: string
+    label: Tinycast 唤出快捷键
+    description: 仅“热键”方式使用，需与 Tinycast 中唤出面板的快捷键一致，例如 command space
+    defaultValue: command space
+javaScript: |
+  const text = popclip.input.text;
+  const delivery = String(popclip.options.delivery || "hotkey");
+  if (delivery === "deeplink") {
+    const url = "tinycast://command/ai-chat?fallbackText=" + encodeURIComponent(text);
+    await popclip.openUrl(url);
+    return;
+  }
+  const palette = String(popclip.options.paletteHotkey || "command space").trim();
+  await popclip.copyText(text, { notify: false });
+  await popclip.pressKeys(
+    [palette, "wait 350", "command v", "wait 200", "tab"],
+    { target: "session" }
+  );
