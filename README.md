@@ -1,4 +1,4 @@
-# Tinycast Quick AI · PopClip 扩展
+# Quick AI · PopClip 扩展
 
 把 [Tinycast](https://tinycast.dev) 的 **Quick AI（快速 AI）** 接到 [PopClip](https://www.popclip.dev) 的文字选择条上：选中文字，点一下按钮，文字会直接送到 Tinycast 的 Quick AI 输入框。
 
@@ -17,8 +17,16 @@
 
 ## 安装
 
+### 方式一：Releases（推荐）
+
+1. 打开 [Releases](https://github.com/lhz692/tinycast-popclip-quick-ai/releases/latest)，下载 `Quick-AI.popclipextz`。
+2. 双击下载的 `Quick-AI.popclipextz`，PopClip 会提示安装。
+3. 在 PopClip 设置中确认“Quick AI”已启用。
+
+### 方式二：从源码安装
+
 1. 下载本仓库。
-2. 双击 `Tinycast-Quick-AI.popclipext`，PopClip 会提示安装。
+2. 双击 `Tinycast-Quick-AI.popclipext` 文件夹，PopClip 会提示安装。
 3. 也可以在 PopClip 设置中确认“Quick AI”已启用。
 
 ## 配置
